@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 841669,
         "digest": "sha256:f8f261851e020eb8e34ef4643923e4b7f96a2c1a2e29be9350cf7a10ad547779",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-11-10T14:27:50Z",
         "updated_at": "2026-11-10T14:27:53Z",
         "browser_download_url": "https://github.com/Railway-Op-Sim/GB-Pennine-Services/releases/download/Initial_release/Pennine.Services.zip"

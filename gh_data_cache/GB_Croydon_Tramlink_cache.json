@@ -1,10 +1,10 @@
 [
   {
-    "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/358811718",
-    "assets_url": "https://api.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/358811718/assets",
-    "upload_url": "https://uploads.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/358811718/assets{?name,label}",
+    "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/463977262",
+    "assets_url": "https://api.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/463977262/assets",
+    "upload_url": "https://uploads.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/463977262/assets{?name,label}",
     "html_url": "https://github.com/Railway-Op-Sim/GB-Croydon-Tramlink/releases/tag/v1.0.0",
-    "id": 358811718,
+    "id": 463977262,
     "author": {
       "login": "github-actions[bot]",
       "id": 41898282,
@@ -26,21 +26,21 @@
       "user_view_type": "public",
       "site_admin": false
     },
-    "node_id": "RE_kwDOQ554mM4VYwhG",
+    "node_id": "RE_kwDOQ554mM4bp7su",
     "tag_name": "v1.0.0",
     "target_commitish": "main",
     "name": "Railway-Op-Sim/GB-Croydon-Tramlink Release v1.0.0",
     "draft": false,
     "immutable": false,
     "prerelease": false,
-    "created_at": "2026-07-23T16:17:28Z",
-    "updated_at": "2026-07-23T16:18:28Z",
-    "published_at": "2026-07-23T16:18:27Z",
+    "created_at": "2026-11-30T21:37:29Z",
+    "updated_at": "2026-11-30T21:38:05Z",
+    "published_at": "2026-11-30T21:38:04Z",
     "assets": [
       {
-        "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/assets/487382590",
-        "id": 487382590,
-        "node_id": "RA_kwDOQ554mM4dDN4-",
+        "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Croydon-Tramlink/releases/assets/814554973",
+        "id": 814554973,
+        "node_id": "RA_kwDOQ554mM4wjR9d",
         "name": "Croydon-Tramlink_v1_0_0.zip",
         "label": "",
         "uploader": {
@@ -66,11 +66,11 @@
         },
         "content_type": "application/zip",
         "state": "uploaded",
-        "size": 267722,
-        "digest": "sha256:4c7bc1ece3fe12eed57500ae0089ce50cbd90169ee8c17f62cb466fcc022479b",
-        "download_count": 30,
-        "created_at": "2026-07-23T16:18:27Z",
-        "updated_at": "2026-07-23T16:18:27Z",
+        "size": 267745,
+        "digest": "sha256:67f1df46d42eb9045c8d4f31df9675b3e00d5320253b40d10389571e9789231b",
+        "download_count": 0,
+        "created_at": "2026-11-30T21:38:05Z",
+        "updated_at": "2026-11-30T21:38:05Z",
         "browser_download_url": "https://github.com/Railway-Op-Sim/GB-Croydon-Tramlink/releases/download/v1.0.0/Croydon-Tramlink_v1_0_0.zip"
       }
     ],
