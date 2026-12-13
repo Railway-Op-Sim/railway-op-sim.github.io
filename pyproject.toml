@@ -10,12 +10,12 @@ dependencies = [
     "requests>=2.34.2",
     "semver>=3.0.4",
     "toml>=0.10.2",
-    "railostools",
+    "railostools>=0.7.0",
     "pycountry>=24.6.1",
 ]
 
 [tool.uv.sources]
-railostools = { git = "https://github.com/Railway-Op-Sim/railostools.git", subdirectory = "python", rev = "d4ab600d024232892944fa16d79357aaaf097404" }
+railostools = { git = "https://github.com/Railway-Op-Sim/railostools.git", subdirectory = "python", rev = "v0.7.0" }
 
 [dependency-groups]
 dev = ["httpserver>=1.1.0"]
