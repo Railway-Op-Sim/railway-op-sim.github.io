@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 101610,
         "digest": "sha256:bc53c44414b5c10e80523ae6ae2414323d29c3dedffd4bc80ee389379f7213ec",
-        "download_count": 6,
+        "download_count": 9,
         "created_at": "2026-12-14T17:15:50Z",
         "updated_at": "2026-12-14T17:15:50Z",
         "browser_download_url": "https://github.com/Railway-Op-Sim/GB-Portsmouth-Direct-Line/releases/download/v2.0.0/Portsmouth-Direct-Line_v2_0_0.zip"
