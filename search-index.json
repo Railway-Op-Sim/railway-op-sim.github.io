@@ -277,36 +277,42 @@
   },
   {
     "id": 47,
+    "title": "Dublin Area",
+    "url": "/projects/iarnrod_eireann:_dublin_area.html",
+    "content": "Representation of the local network around the city of Dublin, Ireland"
+  },
+  {
+    "id": 48,
     "title": "Tren De La Costa (AR)",
     "url": "/projects/tren_de_la_costabuenos_aires.html",
     "content": "Surburban rail network along the coast north of Buenos Aires"
   },
   {
-    "id": 48,
+    "id": 49,
     "title": "Mashhad Urban Railway",
     "url": "/projects/mashhad_urban_railway.html",
     "content": "Simulation of the Mashhad Urban Railway network in Mashhad, Iran"
   },
   {
-    "id": 49,
+    "id": 50,
     "title": "Linha Do Algarve",
     "url": "/projects/linha_do_algarve.html",
     "content": "Simulation of the Algave Line in the South of Portugal"
   },
   {
-    "id": 50,
+    "id": 51,
     "title": "Chicago L Train",
     "url": "/projects/chicago_l_train.html",
     "content": "Simulation of the Chicago L Train network"
   },
   {
-    "id": 51,
+    "id": 52,
     "title": "Tren Urbano San Juan",
     "url": "/projects/tren_urbano_san_juan.html",
     "content": "Tren Urbano transit system in San Juan, Puerto Rico"
   },
   {
-    "id": 52,
+    "id": 53,
     "title": "Brisbane North",
     "url": "/projects/brisbane_north.html",
     "content": "Depicts the busy North Coast Main Line through Brisbane"
