@@ -1,36 +1,37 @@
-import pycountry
-from requests.models import Response
-
-
-import http
 import datetime
-import semver
-from railos_static_website.models import Project, Version, FileStorage, Installer
-from railos_static_website.utilities import hash_file
-
-import requests
-import typing
-import re
+import glob
+import hashlib
+import http
+import json
 import os
 import pathlib
-import hashlib
-import tempfile
-import toml
-import json
-import glob
+import re
 import shutil
-import zipfile
+import tempfile
+import typing
 import urllib.parse
+import zipfile
+import logging
 
+import pycountry
+import requests
+import semver
+import toml
 from pycountry import countries
-
 from railostools.metadata.validation import validate
+from requests.models import Response
+
+from railos_static_website.models import FileStorage, Installer, Project, Version
+from railos_static_website.utilities import hash_file
 
 GITHUB_RESTAPI_ENDPOINT: str = "https://api.github.com"
 RAILOS_GITHUB_ORGANISATION: str = "Railway-Op-Sim"
 MEDIA_DIRECTORY: pathlib.Path = (
     pathlib.Path(__file__).parents[1].joinpath("dist", "media", "project_images")
 )
+
+logging.basicConfig(level=logging.INFO)
+LOGGER = logging.getLogger("RailOSStaticSite")
 
 
 class GitHubRailOSProjectData:
@@ -64,7 +65,7 @@ class GitHubRailOSProjectData:
         )
 
     def error(self, msg: str) -> None:
-        print(f"WARNING: {msg}")
+        LOGGER.warning(f"{msg}")
         with self._error_log.open("a") as out_f:
             _ = out_f.write(msg)
 
@@ -81,7 +82,7 @@ class GitHubRailOSProjectData:
         self._headers = {"User-Agent": user_name}
 
         if self._api_token:
-            print("Using API Token")
+            LOGGER.info("Using API Token")
             self._headers = {"Authorization": f"Bearer {self._api_token}"}
 
         _org_repos: Response = requests.get(
@@ -124,8 +125,8 @@ class GitHubRailOSProjectData:
         _all: dict[tuple[str, str], Version] = {}
         for country_label, country_data in self.projects.items():
             for project_label, project in country_data.items():
-                _all[(country_label, project_label)] = list(
-                    sorted(project.versions.items(), key=lambda i: i[1].release_date)
+                _all[(country_label, project_label)] = sorted(
+                    project.versions.items(), key=lambda i: i[1].release_date
                 )[0][1]
         _all = dict(sorted(_all.items(), key=lambda i: i[1].release_date))
         _out: dict[str, Project] = {}
@@ -139,7 +140,7 @@ class GitHubRailOSProjectData:
         self, user_name: str, cache_file: pathlib.Path
     ) -> None:
         if cache_file.exists():
-            print("Using cache for Repository Listings...")
+            LOGGER.info("Using cache for Repository Listings...")
             with cache_file.open() as in_f:
                 self._repo_list = json.load(in_f)
             return
@@ -151,13 +152,13 @@ class GitHubRailOSProjectData:
         self._headers = {"User-Agent": user_name}
 
         if self._api_token:
-            print("Using API Token")
+            LOGGER.info("Using API Token")
             self._headers = {"Authorization": f"Bearer {self._api_token}"}
 
         next_page: str = f"{_org_repos_url}?page=1"
 
         while next_page:
-            print(f"Getting page {next_page}")
+            LOGGER.info(f"Getting page {next_page}")
 
             _org_repos: Response = requests.get(
                 next_page,
@@ -176,7 +177,7 @@ class GitHubRailOSProjectData:
             cache_file.parent.mkdir(exist_ok=True)
 
             self._repo_list += _org_repos.json()
-            print(f"Appended: {list(i['name'] for i in _org_repos.json())}")
+            LOGGER.info(f"Appended: {list(i['name'] for i in _org_repos.json())}")
 
             _new_page = _org_repos.links.get("next", {}).get("url")
             if _new_page == next_page:
@@ -187,7 +188,7 @@ class GitHubRailOSProjectData:
             json.dump(self._repo_list, out_file, indent=2)
 
     def _filter_to_project_repos(self) -> None:
-        print("Filtering project repositories.")
+        LOGGER.info("Filtering project repositories.")
         _permitted_country_codes: list[str] = ["FN"] + [i.alpha_2 for i in countries]
         _name_check_regex = r"^(\w{2})-.+$"
 
@@ -213,19 +214,23 @@ class GitHubRailOSProjectData:
             raise RuntimeError("No results retrieved after project filter applied")
 
     def _filter_to_released_projects(self, data_cache: pathlib.Path) -> None:
-        print("Filtering on releases.")
+        LOGGER.info("Filtering on releases.")
         _release_results = []
         for result in self._repo_list or []:
             _json_file: pathlib.Path = data_cache.joinpath(
                 f"{result['name'].replace('-', '_')}_cache.json"
             )
             if _json_file.exists():
-                print(f"Using cache file '{_json_file}'...")
+                LOGGER.info(f"Using cache file '{_json_file}'...")
                 self._release_list[result["name"]] = json.load(open(_json_file))
                 _release_results.append(result)
                 continue
 
-            print(result["name"], result["releases_url"].replace("{/id}", ""))
+            LOGGER.info(
+                "Retrieving data for %s %s",
+                result["name"],
+                result["releases_url"].replace("{/id}", ""),
+            )
             _releases_req = requests.get(
                 result["releases_url"].replace("{/id}", ""),
                 headers=self._headers,
@@ -242,6 +247,7 @@ class GitHubRailOSProjectData:
             with _json_file.open("w") as out_f:
                 json.dump(_release_json, out_f, indent=2)
 
+            LOGGER.info("Found releases: %s", self._release_list[result["name"]])
             _release_results.append(result)
 
         if _release_results:
@@ -276,7 +282,7 @@ class GitHubRailOSProjectData:
                 self.error(
                     f"WARNING: Failed to obtain metadata for project from '{download_url}'"
                 )
-                print(f"Package contents: {os.listdir(_out_zip)}")
+                LOGGER.info(f"Package contents: {os.listdir(_out_zip)}")
                 return {}, {}, "", ""
 
             _metadata_file: str = _metadata_files[0]
@@ -287,7 +293,7 @@ class GitHubRailOSProjectData:
                 self.error(
                     f"WARNING: Metadata validation failed for project from '{download_url}':\n{e}"
                 )
-                print(f"Validation returned: {e}")
+                LOGGER.info(f"Validation returned: {e}")
                 return {}, {}, "", ""
 
             _metadata = toml.load(_metadata_file)
@@ -394,11 +400,12 @@ class GitHubRailOSProjectData:
                 _project_name = _project.websafe_name
                 if _project_name_search:
                     _project_name = _project_name_search[1]
-                print(
+                LOGGER.info(
                     f"Creating version '{_meta_data['version']}' for '{_project.name}'"
                 )
                 _project_name = _project_name.replace("_", "")
                 if not _project_name:
+                    self.error("Project name not defined")
                     continue
                 _prog_min_version: str | None = _meta_data.get("minimum_required")
                 _version = Version(
