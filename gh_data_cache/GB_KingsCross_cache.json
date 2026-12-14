@@ -1,10 +1,10 @@
 [
   {
-    "url": "https://api.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/482410312",
-    "assets_url": "https://api.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/482410312/assets",
-    "upload_url": "https://uploads.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/482410312/assets{?name,label}",
+    "url": "https://api.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/482414989",
+    "assets_url": "https://api.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/482414989/assets",
+    "upload_url": "https://uploads.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/482414989/assets{?name,label}",
     "html_url": "https://github.com/Railway-Op-Sim/GB-KingsCross/releases/tag/v1.0.0",
-    "id": 482410312,
+    "id": 482414989,
     "author": {
       "login": "github-actions[bot]",
       "id": 41898282,
@@ -26,21 +26,21 @@
       "user_view_type": "public",
       "site_admin": false
     },
-    "node_id": "RE_kwDOFzWKUM4cwP9I",
+    "node_id": "RE_kwDOFzWKUM4cwRGN",
     "tag_name": "v1.0.0",
     "target_commitish": "main",
     "name": "Railway-Op-Sim/GB-KingsCross Release v1.0.0",
     "draft": false,
     "immutable": false,
     "prerelease": false,
-    "created_at": "2026-12-14T22:50:53Z",
-    "updated_at": "2026-12-14T22:51:38Z",
-    "published_at": "2026-12-14T22:51:38Z",
+    "created_at": "2026-12-14T22:54:41Z",
+    "updated_at": "2026-12-14T22:55:22Z",
+    "published_at": "2026-12-14T22:55:22Z",
     "assets": [
       {
-        "url": "https://api.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/assets/882157090",
-        "id": 882157090,
-        "node_id": "RA_kwDOFzWKUM40lKYi",
+        "url": "https://api.github.com/repos/Railway-Op-Sim/GB-KingsCross/releases/assets/882169578",
+        "id": 882169578,
+        "node_id": "RA_kwDOFzWKUM40lNbq",
         "name": "KingsCross_v1_0_0.zip",
         "label": "",
         "uploader": {
@@ -66,11 +66,11 @@
         },
         "content_type": "application/zip",
         "state": "uploaded",
-        "size": 353230,
-        "digest": "sha256:fa78d7dce323e474d3ddbd4337cb116ef527ad08313c51e44095ef8350f6cbea",
+        "size": 353237,
+        "digest": "sha256:ca01c8d890a0915b5aa6ae9ef16f5f373fbf5689d22f46e20fe7ffc7c690aec4",
         "download_count": 0,
-        "created_at": "2026-12-14T22:51:37Z",
-        "updated_at": "2026-12-14T22:51:37Z",
+        "created_at": "2026-12-14T22:55:22Z",
+        "updated_at": "2026-12-14T22:55:22Z",
         "browser_download_url": "https://github.com/Railway-Op-Sim/GB-KingsCross/releases/download/v1.0.0/KingsCross_v1_0_0.zip"
       }
     ],
