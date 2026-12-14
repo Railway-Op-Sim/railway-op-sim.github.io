@@ -345,7 +345,7 @@ class GitHubRailOSProjectData:
             _display_name: str | None = metadata["display_name"]
             _factual: bool = metadata["factual"]
             _description: str | None = metadata["description"]
-            _year: int = metadata["year"]
+            _year: int | None = metadata.get("year")
             _country_code: str = metadata["country_code"]
         except KeyError as e:
             self.error(

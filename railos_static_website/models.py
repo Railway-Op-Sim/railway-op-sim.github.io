@@ -44,7 +44,7 @@ class Project(pd.BaseModel):
     display_name: str
     factual: bool
     description: str | None = None
-    year: Annotated[pd.PositiveInt, pd.conint(ge=1700)]
+    year: Annotated[pd.PositiveInt | None, pd.conint(ge=1700)]
     country_code: str
     author: str
     versions: dict[semver.Version, Version]
