@@ -247,7 +247,7 @@ class GitHubRailOSProjectData:
             with _json_file.open("w") as out_f:
                 json.dump(_release_json, out_f, indent=2)
 
-            LOGGER.info("Found releases: %s", self._release_list[result["name"]])
+            LOGGER.info("Found %d releases.", len(self._release_list[result["name"]]))
             _release_results.append(result)
 
         if _release_results:
@@ -345,8 +345,10 @@ class GitHubRailOSProjectData:
             _display_name: str | None = metadata["display_name"]
             _factual: bool = metadata["factual"]
             _description: str | None = metadata["description"]
-            _years: list[int] = metadata.get(
-                "year", [scenario.year for scenario in metadata.get("scenario", [])]
+            _years: list[int] = (
+                [year]
+                if (year := metadata.get("year"))
+                else [scenario["year"] for scenario in metadata.get("scenario", [])]
             )
             if not _years:
                 raise KeyError("year")
