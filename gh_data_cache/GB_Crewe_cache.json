@@ -1,10 +1,10 @@
 [
   {
-    "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/358193576",
-    "assets_url": "https://api.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/358193576/assets",
-    "upload_url": "https://uploads.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/358193576/assets{?name,label}",
+    "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/482370309",
+    "assets_url": "https://api.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/482370309/assets",
+    "upload_url": "https://uploads.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/482370309/assets{?name,label}",
     "html_url": "https://github.com/Railway-Op-Sim/GB-Crewe/releases/tag/v1.0.0",
-    "id": 358193576,
+    "id": 482370309,
     "author": {
       "login": "github-actions[bot]",
       "id": 41898282,
@@ -26,21 +26,21 @@
       "user_view_type": "public",
       "site_admin": false
     },
-    "node_id": "RE_kwDOGKBvKc4VWZmo",
+    "node_id": "RE_kwDOGKBvKc4cwGMF",
     "tag_name": "v1.0.0",
     "target_commitish": "main",
     "name": "Railway-Op-Sim/GB-Crewe Release v1.0.0",
     "draft": false,
     "immutable": false,
     "prerelease": false,
-    "created_at": "2026-07-22T17:21:27Z",
-    "updated_at": "2026-07-22T17:22:12Z",
-    "published_at": "2026-07-22T17:22:12Z",
+    "created_at": "2026-12-14T22:10:48Z",
+    "updated_at": "2026-12-14T22:11:37Z",
+    "published_at": "2026-12-14T22:11:37Z",
     "assets": [
       {
-        "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/assets/486217245",
-        "id": 486217245,
-        "node_id": "RA_kwDOGKBvKc4c-xYd",
+        "url": "https://api.github.com/repos/Railway-Op-Sim/GB-Crewe/releases/assets/882002126",
+        "id": 882002126,
+        "node_id": "RA_kwDOGKBvKc40kkjO",
         "name": "Crewe_v1_0_0.zip",
         "label": "",
         "uploader": {
@@ -66,11 +66,11 @@
         },
         "content_type": "application/zip",
         "state": "uploaded",
-        "size": 108492,
-        "digest": "sha256:68c270c670835fb749c798392d1f0ead170b7c77712d069bab4890020945e5b9",
-        "download_count": 43,
-        "created_at": "2026-07-22T17:22:12Z",
-        "updated_at": "2026-07-22T17:22:12Z",
+        "size": 108500,
+        "digest": "sha256:328910988508c184b52cde09e3a8d140c649dcc69c552fe154a56c43534578c0",
+        "download_count": 0,
+        "created_at": "2026-12-14T22:11:36Z",
+        "updated_at": "2026-12-14T22:11:36Z",
         "browser_download_url": "https://github.com/Railway-Op-Sim/GB-Crewe/releases/download/v1.0.0/Crewe_v1_0_0.zip"
       }
     ],
