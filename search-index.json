@@ -85,246 +85,210 @@
   },
   {
     "id": 15,
-    "title": "Alton",
-    "url": "/projects/alton.html",
-    "content": "Alton Main Line from Pirbright Junction to Alton"
-  },
-  {
-    "id": 16,
     "title": "Blackpool",
     "url": "/projects/blackpool.html",
     "content": "Lines to Blackpool North and Blackpool South"
   },
   {
-    "id": 17,
-    "title": "Bognor Regis",
-    "url": "/projects/bognor_regis.html",
-    "content": "Bognor Regis station and sidings"
-  },
-  {
-    "id": 18,
+    "id": 16,
     "title": "Bury St Edmunds",
     "url": "/projects/bury_st_edmunds.html",
     "content": "Bury St Edmunds"
   },
   {
-    "id": 19,
-    "title": "Airedale & Wharfedale Lines (Shipley Triangle)",
-    "url": "/projects/airedale_and_wharfedale_lines_(shipley_triangle).html",
-    "content": "Airedale & Wharfedale Lines from Leeds to Ilkley, Bradford Forster Square and Skipton, including the busy Shipley triangle"
-  },
-  {
-    "id": 20,
-    "title": "Cross City Line (South)",
-    "url": "/projects/cross_city_line_(south).html",
-    "content": "Cross City Line between Birmingham New Street, Redditch and Bromsgrove"
-  },
-  {
-    "id": 21,
+    "id": 17,
     "title": "Ipswich",
     "url": "/projects/ipswich.html",
     "content": "Great Eastern Main Line from Ipswich to Diss, and Felixstowe branch."
   },
   {
-    "id": 22,
-    "title": "Bath Spa Area",
-    "url": "/projects/bath_spa_area.html",
-    "content": "The Bath Spa area, including the Melksham chord"
-  },
-  {
-    "id": 23,
+    "id": 18,
     "title": "Wolverhampton",
     "url": "/projects/wolverhampton.html",
     "content": "Simulation of Wolverhampton, UK in March 2025"
   },
   {
-    "id": 24,
+    "id": 19,
     "title": "Worcester Region",
     "url": "/projects/worcester_region.html",
     "content": "Simulation of the area around Worcester, UK"
   },
   {
-    "id": 25,
+    "id": 20,
     "title": "Portsmouth Direct Line",
     "url": "/projects/portsmouth_direct_line.html",
     "content": "Portsmouth Direct Line from Farncombe to Rowlands Castle"
   },
   {
-    "id": 26,
+    "id": 21,
     "title": "Croydon Tramlink",
     "url": "/projects/croydon_tramlink.html",
     "content": "Entire Croydon Tramlink Network"
   },
   {
-    "id": 27,
+    "id": 22,
     "title": "GWML Thames Valley",
     "url": "/projects/gwml_thames_valley.html",
     "content": "GWML between West Drayton and Twyford, including the Thames Valley branches"
   },
   {
-    "id": 28,
+    "id": 23,
     "title": "Arun Valley Line",
     "url": "/projects/arun_valley_line.html",
     "content": "The Arun Valley Line between Crawley and Arundel"
   },
   {
-    "id": 29,
+    "id": 24,
     "title": "Far North Line",
     "url": "/projects/far_north_line.html",
     "content": "Far North Line"
   },
   {
-    "id": 30,
+    "id": 25,
     "title": "Emerson Park",
     "url": "/projects/emerson_park.html",
     "content": "The Romford to Upminster Line of the London Overground"
   },
   {
-    "id": 31,
+    "id": 26,
     "title": "Fareham",
     "url": "/projects/fareham.html",
     "content": "The Fareham Area, including the lines between St Denys, Eastleigh and Cosham"
   },
   {
-    "id": 32,
+    "id": 27,
     "title": "Mole Valley Line",
     "url": "/projects/mole_valley_line.html",
     "content": "Mole Valley Line and New Guildford Lines"
   },
   {
-    "id": 33,
+    "id": 28,
     "title": "North Downs Line East",
     "url": "/projects/north_downs_line_east.html",
     "content": "Norht Downs Line from Guildford to Redhill"
   },
   {
-    "id": 34,
+    "id": 29,
     "title": "North Downs Line West",
     "url": "/projects/north_downs_line_west.html",
     "content": "North Downs Line from Reading to Guildford, and Waterloo to Reading line from Reading to Staines"
   },
   {
-    "id": 35,
+    "id": 30,
     "title": "Peterborough",
     "url": "/projects/peterborough.html",
     "content": "Peterborough area, and the East Coast Main Line to Biggleswade"
   },
   {
-    "id": 36,
+    "id": 31,
     "title": "Portsmouth Area",
     "url": "/projects/portsmouth_area.html",
     "content": "A simulation of the West Coastway route between Chichester and Cosham, as well as the Portsmouth Direct Line between Havant and Portsmouth Harbour"
   },
   {
-    "id": 37,
+    "id": 32,
     "title": "Romsey & Salisbury",
     "url": "/projects/romsey_and_salisbury.html",
     "content": "The lines in the Salisbury area, from Chandler's Ford and Romsey to Warminster"
   },
   {
-    "id": 38,
+    "id": 33,
     "title": "Thameslink Core",
     "url": "/projects/thameslink_core.html",
     "content": "The Thameslink Core between London Blackfriars and St Pancras International"
   },
   {
-    "id": 39,
+    "id": 34,
     "title": "West Anglia Main Line",
     "url": "/projects/west_anglia_main_line.html",
     "content": "The West Anglia Main Line between Harlow Town and Cambridge North, and the Stansted Airport branch"
   },
   {
-    "id": 40,
+    "id": 35,
     "title": "West of England Main Line",
     "url": "/projects/west_of_england_main_line.html",
     "content": "West of England Main Line between Salisbury and Exeter, and the Heart of Wessex Line between Dorchester and Castle Cary"
   },
   {
-    "id": 41,
+    "id": 36,
     "title": "Gravesend",
     "url": "/projects/gravesend.html",
     "content": "The line between Dartford and Strood via Gravesend"
   },
   {
-    "id": 42,
+    "id": 37,
     "title": "Metropolitana di Napoli",
     "url": "/projects/metropolitana_di_napoli.html",
     "content": "Representation of the Metro railway system in Naples, Italy."
   },
   {
-    "id": 43,
+    "id": 38,
     "title": "Geneva Area",
     "url": "/projects/genevaswitzerland.html",
     "content": "Representation of the railway network around the city of Geneva, Switzerland operated by SBB CFF FFS."
   },
   {
-    "id": 44,
+    "id": 39,
     "title": "Paris Metro",
     "url": "/projects/paris_metro.html",
     "content": "Representation of the Paris Metro connecting the suburbs of Paris with the city centre."
   },
   {
-    "id": 45,
+    "id": 40,
     "title": "Western Lyon Tram Train",
     "url": "/projects/western_lyon_tram_train.html",
     "content": "Representation of the Western Lyon Tram-Train network."
   },
   {
-    "id": 46,
+    "id": 41,
     "title": "Xmas Tree",
     "url": "/projects/o'_tannenbaum_(christmas_tree_map).html",
     "content": "A fun map utilising signals as Christmas tree lights."
   },
   {
-    "id": 47,
+    "id": 42,
     "title": "Xmas 2022",
     "url": "/projects/christmas_2022.html",
     "content": "A casual fun simulation to celebrate Christmas 2022"
   },
   {
-    "id": 48,
-    "title": "Enoshima Electric Railway/Enoden Line",
-    "url": "/projects/enoshima_railway.html",
-    "content": "Privately run railway line running from Kamakura to Fujisawa in Japan"
-  },
-  {
-    "id": 49,
+    "id": 43,
     "title": "Simulation of Antwerp south",
     "url": "/projects/antwerpen_centraal.html",
     "content": "Simulation covering the lines from Antwerpen Centraal to St. Katelijne-Waver/Lier"
   },
   {
-    "id": 50,
+    "id": 44,
     "title": "Tren De La Costa (AR)",
     "url": "/projects/tren_de_la_costabuenos_aires.html",
     "content": "Surburban rail network along the coast north of Buenos Aires"
   },
   {
-    "id": 51,
+    "id": 45,
     "title": "Mashhad Urban Railway",
     "url": "/projects/mashhad_urban_railway.html",
     "content": "Simulation of the Mashhad Urban Railway network in Mashhad, Iran"
   },
   {
-    "id": 52,
+    "id": 46,
     "title": "Linha Do Algarve",
     "url": "/projects/linha_do_algarve.html",
     "content": "Simulation of the Algave Line in the South of Portugal"
   },
   {
-    "id": 53,
+    "id": 47,
     "title": "Chicago L Train",
     "url": "/projects/chicago_l_train.html",
     "content": "Simulation of the Chicago L Train network"
   },
   {
-    "id": 54,
+    "id": 48,
     "title": "Tren Urbano San Juan",
     "url": "/projects/tren_urbano_san_juan.html",
     "content": "Tren Urbano transit system in San Juan, Puerto Rico"
   },
   {
-    "id": 55,
+    "id": 49,
     "title": "Brisbane North",
     "url": "/projects/brisbane_north.html",
     "content": "Depicts the busy North Coast Main Line through Brisbane"
