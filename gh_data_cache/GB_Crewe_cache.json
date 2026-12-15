@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 108500,
         "digest": "sha256:328910988508c184b52cde09e3a8d140c649dcc69c552fe154a56c43534578c0",
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2026-12-14T22:11:36Z",
         "updated_at": "2026-12-14T22:11:36Z",
         "browser_download_url": "https://github.com/Railway-Op-Sim/GB-Crewe/releases/download/v1.0.0/Crewe_v1_0_0.zip"
