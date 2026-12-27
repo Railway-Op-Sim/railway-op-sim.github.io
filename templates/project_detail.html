@@ -27,6 +27,7 @@
             <p>
             <i> With special thanks to: {{ project.contributors | join(', ') }}</i>
             </p>
+            {% endif %}
             <p class="text-body-secondary">
                 sha256:{{ latest_version.download_hash }}
             </p>
