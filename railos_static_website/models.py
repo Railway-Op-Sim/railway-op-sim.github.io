@@ -1,5 +1,6 @@
 import datetime
 from typing import Annotated
+
 import pycountry
 import pydantic as pd
 import semver
@@ -47,6 +48,7 @@ class Project(pd.BaseModel):
     years: list[Annotated[pd.PositiveInt, pd.conint(ge=1700)]]
     country_code: str
     author: str
+    contributors: list[str] | None = None
     versions: dict[semver.Version, Version]
     model_config = MODEL_CONFIG
 

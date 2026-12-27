@@ -3,6 +3,7 @@ import glob
 import hashlib
 import http
 import json
+import logging
 import os
 import pathlib
 import re
@@ -11,7 +12,6 @@ import tempfile
 import typing
 import urllib.parse
 import zipfile
-import logging
 
 import pycountry
 import requests
@@ -70,15 +70,7 @@ class GitHubRailOSProjectData:
             _ = out_f.write(msg)
 
     def _get_installers(self, user_name: str) -> dict[semver.Version, Installer]:
-        _api_url: str = "/".join(
-            (
-                GITHUB_RESTAPI_ENDPOINT,
-                "repos",
-                RAILOS_GITHUB_ORGANISATION,
-                self._installer_repo,
-                "releases",
-            )
-        )
+        _api_url: str = f"{GITHUB_RESTAPI_ENDPOINT}/repos/{RAILOS_GITHUB_ORGANISATION}/{self._installer_repo}/releases"
         self._headers = {"User-Agent": user_name}
 
         if self._api_token:
@@ -125,9 +117,9 @@ class GitHubRailOSProjectData:
         _all: dict[tuple[str, str], Version] = {}
         for country_label, country_data in self.projects.items():
             for project_label, project in country_data.items():
-                _all[(country_label, project_label)] = sorted(
+                _all[(country_label, project_label)] = min(
                     project.versions.items(), key=lambda i: i[1].release_date
-                )[0][1]
+                )[1]
         _all = dict(sorted(_all.items(), key=lambda i: i[1].release_date))
         _out: dict[str, Project] = {}
         for i, (country, key) in enumerate(_all):
@@ -145,8 +137,8 @@ class GitHubRailOSProjectData:
                 self._repo_list = json.load(in_f)
             return
 
-        _org_repos_url: str = "/".join(
-            (GITHUB_RESTAPI_ENDPOINT, "orgs", RAILOS_GITHUB_ORGANISATION, "repos")
+        _org_repos_url: str = (
+            f"{GITHUB_RESTAPI_ENDPOINT}/orgs/{RAILOS_GITHUB_ORGANISATION}/repos"
         )
 
         self._headers = {"User-Agent": user_name}
@@ -177,7 +169,7 @@ class GitHubRailOSProjectData:
             cache_file.parent.mkdir(exist_ok=True)
 
             self._repo_list += _org_repos.json()
-            LOGGER.info(f"Appended: {list(i['name'] for i in _org_repos.json())}")
+            LOGGER.info(f"Appended: {[i['name'] for i in _org_repos.json()]}")
 
             _new_page = _org_repos.links.get("next", {}).get("url")
             if _new_page == next_page:
@@ -310,10 +302,10 @@ class GitHubRailOSProjectData:
                 _ = shutil.copy(
                     _image_local[0], os.path.join(MEDIA_DIRECTORY, _image_file)
                 )
-                _image_local_data = "/".join(["/media/project_images", _image_file])
+                _image_local_data = f"/media/project_images/{_image_file}"
             except IndexError:
                 self.error(
-                    f"Failed to get local image data for '{_metadata["name"]}'. "
+                    f"Failed to get local image data for '{_metadata['name']}'. "
                     + f"Expected file '{_image_file}' in Images folder of archive, but this does not exist."
                 )
                 return {}, {}, "", ""
@@ -345,6 +337,7 @@ class GitHubRailOSProjectData:
             _display_name: str | None = metadata["display_name"]
             _factual: bool = metadata["factual"]
             _description: str | None = metadata["description"]
+            _contributors: list[str] | None = metadata.get("contributors")
             _years: list[int] = (
                 [year]
                 if (year := metadata.get("year"))
@@ -371,6 +364,7 @@ class GitHubRailOSProjectData:
             years=_years,
             country_code=_country_code,
             author=author,
+            contributors=contributors,
             versions={},
         )
 

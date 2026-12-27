@@ -1,10 +1,11 @@
-import json
 import datetime
-import jinja2
+import json
 import pathlib
 
-from railos_static_website.github_populate import GitHubRailOSProjectData
+import jinja2
+
 from railos_static_website.check_release import GitHubRailOSReleaseData
+from railos_static_website.github_populate import GitHubRailOSProjectData
 
 
 def render_page(
@@ -52,7 +53,7 @@ if __name__ in "__main__":
     _project_data = GitHubRailOSProjectData(
         destination=_destination, user_name=github_username, api_token=_args.token
     )
-    _versions = sorted(list(_program_releases.program_versions.keys()))
+    _versions = sorted(_program_releases.program_versions.keys())
     _search_index_file = pathlib.Path(__file__).parent.joinpath(
         "dist", "search-index.json"
     )
@@ -77,7 +78,7 @@ if __name__ in "__main__":
         if page.stem == "project_detail":
             _id: int = 3
             for country_projects in _project_data.projects.values():
-                for project_name, project in country_projects.items():
+                for project in country_projects.values():
                     _index.append(
                         {
                             "id": _id,

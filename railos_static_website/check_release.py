@@ -1,17 +1,13 @@
-import semver
-from requests.compat import _ver
-import logging
-import typing
-import re
-import os
-import urllib.parse
-import zipfile
-import pathlib
-import tempfile
 import json
+import pathlib
+import re
+import typing
+import urllib.parse
+
 import requests
-from railos_static_website.models import ProgramVersion, FileStorage
-from railos_static_website.utilities import hash_file
+import semver
+
+from railos_static_website.models import FileStorage, ProgramVersion
 
 GITHUB_RESTAPI_ENDPOINT: str = "https://api.github.com"
 RAILOS_ABALL_USER: str = "AlbertBall"
@@ -55,15 +51,7 @@ class GitHubRailOSReleaseData:
             print("Using cache for Repository Listings...")
             with cache_file.open() as in_f:
                 return json.load(in_f)
-        _railos_releases_url: str = "/".join(
-            (
-                GITHUB_RESTAPI_ENDPOINT,
-                "repos",
-                RAILOS_ABALL_USER,
-                RAILOS_REPOSITORY,
-                "releases",
-            )
-        )
+        _railos_releases_url: str = f"{GITHUB_RESTAPI_ENDPOINT}/repos/{RAILOS_ABALL_USER}/{RAILOS_REPOSITORY}/releases"
 
         self._headers = {"User-Agent": user_name}
 
