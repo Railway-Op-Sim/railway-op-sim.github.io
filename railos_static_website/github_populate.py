@@ -364,7 +364,7 @@ class GitHubRailOSProjectData:
             years=_years,
             country_code=_country_code,
             author=author,
-            contributors=contributors,
+            contributors=_contributors,
             versions={},
         )
 
