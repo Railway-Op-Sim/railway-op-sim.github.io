@@ -90,3 +90,33 @@ class ProgramVersion(pd.BaseModel):
 
     def __str__(self) -> str:
         return f"Railway Operation Simulator ({self.semantic_version})"
+
+
+class Utility(pd.BaseModel):
+    version: semver.Version
+    name: str
+    author: str
+    image_url: str
+    project_url: str
+    release_date: datetime.date
+    description: str
+    download_url: FileStorage
+    model_config = MODEL_CONFIG
+
+    def __str__(self) -> str:
+        return f"{self.name} (v{self.semantic_version})"
+
+    @property
+    def websafe_name(self) -> str:
+        return (
+            self.name.replace("-", "")
+            .replace(".", "")
+            .replace("\\", "")
+            .replace("/", "")
+            .replace(", ", "")
+            .replace(",", "")
+            .replace("&", "and")
+            .replace("!", "")
+            .replace(" ", "_")
+            .lower()
+        )
