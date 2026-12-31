@@ -6,13 +6,13 @@
 <div class="container text-center">
     <div class="row">
         <div class="col d-block d-sm-none mb-4">
-            {% set latest_version = project.versions.values() | sort(attribute="release_date, semantic_version") | last %}
+            {% set latest_version = project.versions.values() | sort(attribute="release_date,semantic_version") | last %}
             <img class="img-fluid" src="{{ latest_version.image_url }}" alt="">
         </div>
     </div>
     <div class="row">
         <div class="col align-items-end d-none d-sm-block">
-            {% set latest_version = project.versions.values() | sort(attribute="release_date, semantic_version") | last %}
+            {% set latest_version = project.versions.values() | sort(attribute="release_date,semantic_version") | last %}
             <img class="d-inline-block align-text-top img-fluid" src="{{ latest_version.image_url }}" alt="">
         </div>
         <div class="col text-start">
