@@ -346,5 +346,11 @@
     "title": "Brisbane North",
     "url": "/projects/brisbane_north.html",
     "content": "Depicts the busy North Coast Main Line through Brisbane"
+  },
+  {
+    "id": 59,
+    "title": "Saltsjobanan Stockholm",
+    "url": "/projects/saltsj\u00f6banan_stockholm.html",
+    "content": "Simulation covering the Saltsj\u00f6banan railway running from Stockholm to the south-east"
   }
 ]
